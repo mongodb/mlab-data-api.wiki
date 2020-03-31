@@ -10,10 +10,13 @@ See [Configuration](https://github.com/mongodb/mlab-data-api/wiki/Configuration)
 
 **WIP**
 
-1. Login to ECS
-1. Click "Get Started"
-1. Configure custom container
-1. Configure service
-1. Configure cluster
-1. Build
-1. Make requests to API
+### 1. Login to ECS and click "Get Started"
+
+* Login to the [Amazon ECS console](https://console.aws.amazon.com/ecs/home?region=us-east-1#/getStarted)
+* Click the blue "Get Started" button
+
+### 2. Configure custom container
+### 3. Configure service
+### 4. Configure cluster
+### 5. Build
+### 6. Make requests to API
