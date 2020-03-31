@@ -1,5 +1,3 @@
-# Configuration
-
 ## Environment Variables
 
 * `MLAB_DATA_API_KEY`: API key required to authenticate all requests
