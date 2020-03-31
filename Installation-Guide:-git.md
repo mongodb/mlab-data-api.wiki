@@ -1,5 +1,3 @@
-# Installation Guide: git
-
 ## Prerequisites
 
 * Java 11
