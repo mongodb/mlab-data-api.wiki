@@ -5,6 +5,6 @@ The *mLab Data API* is a standalone service for accessing MongoDB deployments us
 * [Configuration](https://github.com/mongodb/mlab-data-api/wiki/Configuration)
 * Installation Guides
   * [git](https://github.com/mongodb/mlab-data-api/wiki/Installation-Guide:-git)
-  * Docker
+  * [Docker](https://github.com/mongodb/mlab-data-api/wiki/Installation-Guide:-Docker)
   * Amazon ECS
 * API Reference
