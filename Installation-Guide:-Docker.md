@@ -1,5 +1,3 @@
-# Installation Guide: Docker
-
 ## Prerequisites
 
 * [docker CLI](https://www.docker.com/)
