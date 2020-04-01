@@ -90,12 +90,12 @@
 
 > _Figure 8:_
 >
-> <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_service.png" width="600">
+> <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_service.png" width="600">
 
 > _Figure 9:_
 >
-> <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_group.png" width="600">
+> <img title="Group" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_group.png" width="600">
 
 > _Figure 10:_
 >
-> <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_load_balancer.png" width="600">
+> <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_load_balancer.png" width="600">
