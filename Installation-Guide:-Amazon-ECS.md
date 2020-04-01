@@ -4,46 +4,76 @@
 
 ## Deploying to Amazon ECS
 
-**WIP**
-
 ### 1. Login to ECS and click "Get Started"
 
 * Login to the [Amazon ECS console](https://console.aws.amazon.com/ecs/home?region=us-east-1#/getStarted)
 * Switch to the us-east-1 region if necessary
-* Click the blue "Get Started" button
+* Click the blue "Get Started" button (Fig. 1)
   * If you end up on the "Clusters" page, click the grey "Get Started" button (NOT the blue "Create Cluster" button)
 
-![Get Started](https://github.com/mongodb/mlab-data-api/wiki/images/01_get_started.png)
+
+> _Figure 1:_
+>
+> <img title="Get Started" src="https://github.com/mongodb/mlab-data-api/wiki/images/01_get_started.png" width="600">
+
 
 ### 2. Configure custom container
 
-* Click the "Configure" button in the "custom" container definition
-* Fill out the following container fields:
+* Click the "Configure" button in the "custom" container definition (Fig. 2)
+* Fill out the following container fields (Fig. 3):
   * **Container name**: mlab-data-api
   * **Image**: quay.io/mongodb/mlab-data-api
   * **Port mappings**: 8080 | tcp
-* Expand the “Advanced” settings and fill out the environment variables:
+* Expand the “Advanced” settings and fill out the environment variables (Fig. 4):
   * **`MLAB_DATA_API_KEY`**: Secret API key for authenticating all requests
   * **`MLAB_DATA_API_CONFIG`**: Raw JSON config (see [Configuration](https://github.com/mongodb/mlab-data-api/wiki/Configuration) for more info)
     * Configure the port as 8080
 * Click the blue "Update" button
 
+
+> _Figure 2:_
+>
+> <img title="Container" src="https://github.com/mongodb/mlab-data-api/wiki/images/02_container.png" width="600">
+
+
+> _Figure 3:_
+>
+> <img title="Custom container" src="https://github.com/mongodb/mlab-data-api/wiki/images/02_custom_container.png" width="600">
+
+
+> _Figure 4:_
+>
+> <img title="Environment vars" src="https://github.com/mongodb/mlab-data-api/wiki/images/02_env_vars.png" width="700">
+
+
 ### 3. Configure task
 
 * Click the "Edit" button in the "Task Definition" section
-* Set the "Task definition name" to "mlab-data-api"
+* Set the "Task definition name" to "mlab-data-api" (Fig. 5)
 * Click the blue "Save" button
 * Click the blue "Next" button
 
+> _Figure 5:_
+>
+> <img title="Task" src="https://github.com/mongodb/mlab-data-api/wiki/images/03_task.png" width="600">
+
 ### 4. Configure service
 
-* For "Load balancer type" choose "Application Load Balancer"
+* For "Load balancer type" choose "Application Load Balancer" (Fig. 6)
 * Click the blue "Next" button
+
+> _Figure 6:_
+>
+> <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/04_service.png" width="600">
 
 ### 5. Configure cluster
 
-* Set "Cluster name" to "mlab-data-api"
-* Click the blue "Next" button
+* Set "Cluster name" to "mlab-data-api" (Fig. 7)
+* Click the blue "Next" button 
+
+> _Figure 7:_
+>
+> <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/05_cluster.png" width="600">
 
 ### 6. Build
 
@@ -53,7 +83,19 @@
 
 ### 7. Make requests to API
 
-* To make requests to the API, you’ll need the DNS address for the gateway.  To find it, first click on the “Target Group Name” under “Load Balancing” in the “Details” tab of the service, which will take you to the group.
-* Click on the "Load balancer" ID in the "Basic Configuration" section to go to the load balancer configuration.
-* Copy the "DNS name" from the "Basic Configuration" section and use that as the base URL for your API requests.
+* To make requests to the API, you’ll need the DNS address for the gateway.  To find it, first click on the “Target Group Name” under “Load Balancing” in the “Details” tab of the service, which will take you to the group. (Fig. 8)
+* Click on the "Load balancer" ID in the "Basic Configuration" section to go to the load balancer configuration. (Fig. 9)
+* Copy the "DNS name" from the "Basic Configuration" section and use that as the base URL for your API requests. (Fig. 10)
   * Consider creating a more useful DNS entry that maps to the above DNS name for convenience.
+
+> _Figure 8:_
+>
+> <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_service.png" width="600">
+
+> _Figure 9:_
+>
+> <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_group.png" width="600">
+
+> _Figure 10:_
+>
+> <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_load_balancer.png" width="600">
