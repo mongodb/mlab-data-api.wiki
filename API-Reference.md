@@ -269,7 +269,6 @@ To run a MongoDB database command, send a POST request to the runCommand endpoin
 - `ping`
 - `profile`
 - `repairDatabase`
-- `resetError`
 - `whatsmyuri`
 - `aggregate`
 - `convertToCapped`
