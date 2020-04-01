@@ -27,7 +27,7 @@ To get the databases linked to the authenticated account:
 
     Example:
     <HOST>/api/1/databases?apiKey=<API_KEY>
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 To get all the databases for a cluster linked to the authenticated account:
 
@@ -37,7 +37,7 @@ To get all the databases for a cluster linked to the authenticated account:
 	<HOST>/api/1/clusters/cluster-id/databases?apiKey=<API_KEY>
 
     Where "cluster-id" is in the form of "rs-<cluster>" (e.g., rs-ds012345)
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 ### List collections
 To get the collections in the specified database:
@@ -46,7 +46,7 @@ To get the collections in the specified database:
 
     Example:
     <HOST>/api/1/databases/my-db/collections?apiKey=<API_KEY>
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 ### List documents
@@ -60,7 +60,7 @@ To get the documents in the specified collection. If no parameters are passed, i
     Optional parameters
     [q=<query>][&c=true][&f=<fields>][&fo=true][&s=<order>][&sk=<skip>][&l=<limit>]
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 Optional parameters ([MongoDB reference](http://docs.mongodb.com/v3.6/reference/operator/)):
 
@@ -95,13 +95,13 @@ Examples using these parameters:
 	"sk" and "l" example - sort by "name" ascending and return 10 documents after skipping 20
 	 <HOST>/api/1/databases/my-db/collections/my-coll?s={"name":1}&sk=20&l=10&apiKey=<API_KEY>
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 Date example using [extended json format with ISO-8601 date format](http://docs.mongodb.com/v3.6/reference/mongodb-extended-json/#date):
 
 	<HOST>/api/1/databases/my-db/collections/my-coll?q={"date": {"$gt": {"$date": "2017-07-20T23:23:50Z"}, "$lt": {"$date": "2017-08-20T23:23:50Z"}}}&apiKey=<API_KEY>
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 ### Create collection
@@ -124,7 +124,7 @@ To create a new document in the specified collection:
 			  type: "POST",
 			  contentType: "application/json" } );
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 If you POST a document that contains an `_id` field, the effect will be to overwrite any existing document with that `_id`. When your document already includes an `_id` value, think of POST like "save" or "upsert" (discussed below) rather than "create" or "insert".
 
@@ -146,7 +146,7 @@ To add multiple documents to the specified collection, specify a list of documen
 			  type: "POST",
 			  contentType: "application/json" } );
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 ### Update multiple documents
@@ -167,7 +167,7 @@ To update one or more documents in the specified collection, use a PUT request w
 	Optional parameters:
 	[q=<query>][&m=true][&u=true]
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 Optional parameters:
 
@@ -196,7 +196,7 @@ To replace the contents of some or all of a collection, use a PUT request with a
 	Optional parameters:
 	[q=<query>]
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 Optional parameters:
@@ -213,7 +213,7 @@ Returns the document with the specified `_id`:
 	Example:
 	<HOST>/api/1/databases/my-db/collections/my-coll/4e7315a65e4ce91f885b7dde?apiKey=<API_KEY>
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 Modifies the document matching the specified `_id`. If no document matching the specified `_id` already exists, it creates a new document. The data payload should contain a replacement document or update modifiers ([MongoDB reference](http://docs.mongodb.com/v3.6/core/write-operations-introduction/#write-op-update)):
@@ -237,7 +237,7 @@ Modifies the document matching the specified `_id`. If no document matching the 
 			  type: "PUT",
 			  contentType: "application/json" } );
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 Deletes the document with the specified `_id`:
@@ -257,7 +257,7 @@ Deletes the document with the specified `_id`:
 			  success: function (data) { },
 			  error: function (xhr, status, err) { } } );
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 ### Run database and collection-level commands
@@ -296,7 +296,7 @@ To run a MongoDB database command, send a POST request to the runCommand endpoin
 				   alert( msg );
 			  } } )
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 ## HTML Status Codes
@@ -343,7 +343,7 @@ Here's an example of posting special characters using the UTF-8 character set.
 			  type: "POST",
 			  contentType: "application/json;charset=utf-8" } );
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 ## Frequently Asked Questions (FAQ)
@@ -367,7 +367,7 @@ If you're open to using a JavaScript Library, try DateJS. There's a [Google reso
 			  type: "POST",
 			  contentType: "application/json" } );
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 ### Q. Does the Data API support MongoDB's aggregation framework?
 
@@ -399,7 +399,7 @@ The code below performs a document update to the "party" document with id `$scop
 					   $scope.SaveButton = "Add";
 		  }).error(function (data, status, headers, config) { alert(status) });
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 
 
