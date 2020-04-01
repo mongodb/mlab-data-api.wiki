@@ -99,3 +99,27 @@
 > _Figure 10:_
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_load_balancer.png" width="600">
+
+## Modifying Running Configuration
+
+Follow these steps to change the API key or configuration of your running mLab Data API ECS deployment
+
+### 1. Create new task revision
+* Click on "Task Definitions" in the left nav
+* Select the checkbox next to the "mlab-data-api" task
+* Click "Create new revision"
+### 2. Modify container configuration
+* Scroll down to "Container Definitions" section
+* Click on the "mlab-data-api" container
+* Scroll down to the "Environment variables" section
+* Modify the `MLAB_DATA_API_KEY` and `MLAB_DATA_API_CONFIG` variables as needed
+* Click the blue "Update" button
+* Click the blue "Create" button
+### 3. Deploy new task revision
+* Click on "Clusters" in the left nav
+* Click on the "mlab-data-api" cluster
+* In the "Services" tab, click on the "mlab-data-api-service"
+* Click the blue "Update" button
+* In the "Task Definition" section, select the latest revision
+* Click "Skip to review"
+* Click "Update service"
