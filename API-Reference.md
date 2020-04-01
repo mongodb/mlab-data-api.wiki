@@ -6,7 +6,7 @@ Each API request must pass an `apiKey` query parameter with the API key as defin
 
     /api/1/clusters?apiKey=2E81PUmPFI84t7UIc_5YdldAp1ruUPKye
 
-###### Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators.
+###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
 ### Base URL Path
 
