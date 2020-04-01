@@ -81,7 +81,7 @@
 * Wait for service to finish provisioning
 * Click "View service"
 
-### 7. Make requests to API
+### 7. Find your service's URL
 
 * To make requests to the API, you’ll need the DNS address for the gateway.  To find it, first click on the “Target Group Name” under “Load Balancing” in the “Details” tab of the service, which will take you to the group. (Fig. 8)
 * Click on the "Load balancer" ID in the "Basic Configuration" section to go to the load balancer configuration. (Fig. 9)
