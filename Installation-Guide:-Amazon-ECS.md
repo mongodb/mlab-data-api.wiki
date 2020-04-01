@@ -114,20 +114,51 @@ Follow these steps to change the API key or configuration of your running mLab D
 
 ### 1. Create new task revision
 * Click on "Task Definitions" in the left nav
-* Select the checkbox next to the "mlab-data-api" task
+* Select the checkbox next to the "mlab-data-api" task (Fig. 11)
 * Click "Create new revision"
+
+> _Figure 11:_
+>
+> <img title="Task Definitions" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_01_task_definitions.png" width="600">
+
 ### 2. Modify container configuration
 * Scroll down to "Container Definitions" section
-* Click on the "mlab-data-api" container
+* Click on the "mlab-data-api" container (Fig. 12)
 * Scroll down to the "Environment variables" section
-* Modify the `MLAB_DATA_API_KEY` and `MLAB_DATA_API_CONFIG` variables as needed
+* Modify the `MLAB_DATA_API_KEY` and `MLAB_DATA_API_CONFIG` variables as needed (Fig. 13)
 * Click the blue "Update" button
 * Click the blue "Create" button
+
+> _Figure 12:_
+>
+> <img title="Container Definitions" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_02_container_definitions.png" width="600">
+
+> _Figure 13:_
+>
+> <img title="Environment Variables" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_02_environment_variables.png" width="800">
+
 ### 3. Deploy new task revision
 * Click on "Clusters" in the left nav
-* Click on the "mlab-data-api" cluster
-* In the "Services" tab, click on the "mlab-data-api-service"
-* Click the blue "Update" button
-* In the "Task Definition" section, select the latest revision
+* Click on the "mlab-data-api" cluster (Fig. 14)
+* In the "Services" tab, click on the "mlab-data-api-service" (Fig. 15)
+* Click the blue "Update" button (Fig. 16)
+* In the "Task Definition" section, select the latest revision (Fig. 17)
 * Click "Skip to review"
 * Click "Update service"
+
+> _Figure 14:_
+>
+> <img title="Clusters" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_clusters.png" width="600">
+
+> _Figure 15:_
+>
+> <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_cluster.png" width="600">
+
+> _Figure 16:_
+>
+> <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_service.png" width="800">
+
+> _Figure 17:_
+>
+> <img title="Revision" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_revision.png" width="600">
+
