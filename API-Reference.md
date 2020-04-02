@@ -22,6 +22,7 @@ Please note that the mLab Data API uses [MongoDB Extended JSON in strict mode](h
 
 ### List clusters
 To get a list of the clusters configured in the service:
+
     GET /clusters
 
     Example:
