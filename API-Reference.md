@@ -49,7 +49,6 @@ To get all the databases that a cluster connection has access to:
 To get the collections in the specified database:
 
     GET /clusters/{cluster}/databases/{database}/collections
-
     GET /databases/{database}/collections
 
     Example:
@@ -61,6 +60,7 @@ To get the collections in the specified database:
 To get the documents in the specified collection. If no parameters are passed, it lists all of them. Otherwise, it lists the documents in the collection matching the specified parameters:
 
     GET /clusters/{cluster}/databases/{database}/collections/{collection}
+    GET /databases/{database}/collections/{collection}
 
     Example listing all documents in a given collection:
     <HOST>/api/1/clusters/{cluster}/databases/my-db/collections/my-coll?apiKey=<API_KEY>
@@ -122,6 +122,7 @@ To create a new document in the specified collection:
 ##### [jQuery reference](http://api.jquery.com/jQuery.ajax/)
 
 	POST /clusters/{cluster}/databases/{database}/collections/{collection}
+    POST /databases/{database}/collections/{collection}
 	Content-Type: application/json
 	Body: <JSON data>
 
@@ -144,6 +145,7 @@ To add multiple documents to the specified collection, specify a list of documen
 ##### [jQuery reference](http://api.jquery.com/jQuery.ajax/)
 
 	POST /clusters/{cluster}/databases/{database}/collections/{collection}
+    POST /databases/{database}/collections/{collection}
 	Content-Type: application/json
 	Body: <JSON data>
 
@@ -162,6 +164,7 @@ To add multiple documents to the specified collection, specify a list of documen
 To update one or more documents in the specified collection, use a PUT request with a replacement document or update modifiers in the body ([MongoDB reference](http://docs.mongodb.com/v3.6/core/write-operations-introduction/#write-op-update)):
 
 	PUT /clusters/{cluster}/databases/{database}/collections/{collection}
+    PUT /databases/{database}/collections/{collection}
 	Content-Type: application/json
 	Body: <JSON data>
 
@@ -191,6 +194,7 @@ To replace the contents of some or all of a collection, use a PUT request with a
 ##### [jQuery reference](http://api.jquery.com/jQuery.ajax/)
 
 	PUT /clusters/{cluster}/databases/{database}/collections/{collection}
+    PUT /databases/{database}/collections/{collection}
 	Content-Type: application/json
 	Body: <JSON data>
 
@@ -217,6 +221,7 @@ Optional parameters:
 Returns the document with the specified `_id`:
 
 	GET /clusters/{cluster}/databases/{database}/collections/{collection}/{_id}
+    GET /databases/{database}/collections/{collection}/{_id}
 
 	Example:
 	<HOST>/api/1/clusters/{cluster}/databases/my-db/collections/my-coll/4e7315a65e4ce91f885b7dde?apiKey=<API_KEY>
@@ -228,6 +233,7 @@ Modifies the document matching the specified `_id`. If no document matching the 
 ##### [jQuery reference](http://api.jquery.com/jQuery.ajax/)
 
 	PUT /clusters/{cluster}/databases/{database}/collections/{collection}/{_id}
+    PUT /databases/{database}/collections/{collection}/{_id}
 	Content-Type: application/json
 	Body: <JSON data>
 
@@ -252,6 +258,7 @@ Deletes the document with the specified `_id`:
 ##### [cURL reference](http://curl.haxx.se/docs/manual.html), [jQuery reference](http://api.jquery.com/jQuery.ajax/)
 
 	DELETE /clusters/{cluster}/databases/{database}/collections/{collection}/{_id}
+    DELETE /databases/{database}/collections/{collection}/{_id}
 
 	Example (using cURL):
 	curl -X DELETE '<HOST>/api/1/clusters/{cluster}/databases/my-db/collections/my-coll/4e7315a65e4ce91f885b7dde?apiKey=<API_KEY>
@@ -289,6 +296,7 @@ To run a MongoDB database command, send a POST request to the runCommand endpoin
 
 ##### [jQuery reference](http://api.jquery.com/jQuery.ajax/)
 	POST /clusters/{cluster}/databases/{database}/runCommand
+    POST /databases/{database}/runCommand
 	Content-Type: application/json
 	Body: <JSON data>
 
@@ -340,6 +348,7 @@ Here's an example of posting special characters using the UTF-8 character set.
 ##### [jQuery reference](http://api.jquery.com/jQuery.ajax/)
 
 	POST /clusters/{cluster}/databases/{database}/collections/{collection}
+    POST /databases/{database}/collections/{collection}
 	Content-Type: application/json;charset=utf-8
 	Body: <JSON data>
 
