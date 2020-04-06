@@ -18,7 +18,7 @@ Where `<HOST>` is the DNS address and port of the host serving your instance of 
 
 ## API Reference
 
-Please note that the mLab Data API uses [MongoDB Extended JSON in strict mode](http://docs.mongodb.com/v3.6/reference/mongodb-extended-json/) to encode queries and documents.
+Please note that the mLab Data API uses [MongoDB Extended JSON in strict mode](https://docs.mongodb.com/manual/reference/mongodb-extended-json-v1/) to encode queries and documents.
 
 ### List clusters
 To get a list of the clusters configured in the service:
@@ -106,7 +106,7 @@ Examples using these parameters:
 
 ###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
 
-Date example using [extended json format with ISO-8601 date format](http://docs.mongodb.com/v3.6/reference/mongodb-extended-json/#date):
+Date example using [extended json format with ISO-8601 date format](https://docs.mongodb.com/manual/reference/mongodb-extended-json-v1/#date):
 
 	<HOST>/api/1/clusters/{cluster}/databases/my-db/collections/my-coll?q={"date": {"$gt": {"$date": "2017-07-20T23:23:50Z"}, "$lt": {"$date": "2017-08-20T23:23:50Z"}}}&apiKey=<API_KEY>
 
@@ -391,33 +391,6 @@ If you're open to using a JavaScript Library, try DateJS. There's a [Google reso
 Yes. You can use the `aggregate` command through the `runCommand` endpoint.
 
 That said, as noted in the above [Overview](#overview), we strongly recommend connecting directly to your database using a standard MongoDB driver if possible.
-
-### Q. I cannot update a document using the mLab API from an AngularJS application
-
-*The contents of this section are gratefully borrowed from the experience of one of our beloved mLab customers.*
-
-You're using the mLab API from your AngularJS application, and inserts, gets, and deletes are working with no issues using the `$.ajax()` function. However, updating an existing document is not working.
-
-It turns out things work a little differently for the HTTP PUT verb, which is used to perform updates through the API. You can't just supply type: "PUT" to the `$.ajax()` function — you have to use a different function altogether.
-
-The code below performs a document update to the "party" document with id `$scope.id` using angularjs:
-
-
-    $http.put('<HOST>/api/1/clusters/{cluster}/databases/YOUR_DB/collections/THE_PARTY_COLLECTION/'; +
-               $scope.id + '?apiKey=<API_KEY>',
-		  { 'Address': $scope.party.Address,
-			'Date': $scope.party.Date,
-			'Link': $scope.party.Link,
-			'Photo': $scope.party.Photo
-		  }).success(function (data, status, headers, config) {
-					   $scope.refreshGrid();
-					   $scope.id = '';
-					   $scope.party = {}
-					   $scope.SaveButton = "Add";
-		  }).error(function (data, status, headers, config) { alert(status) });
-
-###### _Your API key, including any clients from which your API key can be recovered, should not be distributed to non-administrators._
-
 
 
 
