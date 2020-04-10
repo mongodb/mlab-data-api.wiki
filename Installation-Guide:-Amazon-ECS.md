@@ -15,7 +15,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 ### 1. Login to ECS and click "Get Started"
 
 * Login to the [Amazon ECS console](https://console.aws.amazon.com/ecs/home?region=us-east-1#/getStarted)
-* Switch to the us-east-1 region if necessary
+* Make sure your ECS console is in the same region as your MongoDB deployment(s)
 * Click the blue "Get Started" button (Fig. 1)
   * If you end up on the "Clusters" page, click the grey "Get Started" button (NOT the blue "Create Cluster" button)
 
