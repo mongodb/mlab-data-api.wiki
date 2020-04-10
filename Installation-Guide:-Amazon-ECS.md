@@ -22,9 +22,10 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 * Login to the [Amazon ECS console](https://console.aws.amazon.com/ecs/home?region=us-east-1#/getStarted)
 * Make sure your ECS console is in the same region as your MongoDB deployment(s)
-* Click the blue "Get Started" button (Fig. 1)
+* Click the blue "Get Started" button ([Fig. 1](#figure_1))
   * If you end up on the "Clusters" page, click the grey "Get Started" button (NOT the blue "Create Cluster" button)
 
+<a name="figure_1">
 
 > _Figure 1:_
 >
@@ -44,16 +45,19 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
     * Configure the port as 8080
 * Click the blue "Update" button
 
+<a name="figure_2">
 
 > _Figure 2:_
 >
 > <img title="Container" src="https://github.com/mongodb/mlab-data-api/wiki/images/02_container.png" width="600">
 
+<a name="figure_3">
 
 > _Figure 3:_
 >
 > <img title="Custom container" src="https://github.com/mongodb/mlab-data-api/wiki/images/02_custom_container.png" width="600">
 
+<a name="figure_4">
 
 > _Figure 4:_
 >
@@ -67,6 +71,8 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 * Click the blue "Save" button
 * Click the blue "Next" button
 
+<a name="figure_5">
+
 > _Figure 5:_
 >
 > <img title="Task" src="https://github.com/mongodb/mlab-data-api/wiki/images/03_task.png" width="600">
@@ -76,6 +82,8 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 * For "Load balancer type" choose "Application Load Balancer" (Fig. 6)
 * Click the blue "Next" button
 
+<a name="figure_6">
+
 > _Figure 6:_
 >
 > <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/04_service.png" width="600">
@@ -84,6 +92,8 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 * Set "Cluster name" to "mlab-data-api" (Fig. 7)
 * Click the blue "Next" button 
+
+<a name="figure_7">
 
 > _Figure 7:_
 >
@@ -102,13 +112,19 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 * Copy the "DNS name" from the "Basic Configuration" section and use that as the base URL for your API requests. (Fig. 10)
   * Consider creating a more useful DNS entry that maps to the above DNS name for convenience.
 
+<a name="figure_8">
+
 > _Figure 8:_
 >
 > <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_service.png" width="600">
 
+<a name="figure_9">
+
 > _Figure 9:_
 >
 > <img title="Group" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_group.png" width="600">
+
+<a name="figure_10">
 
 > _Figure 10:_
 >
@@ -134,21 +150,31 @@ The default load balancer that the above process creates for you is using plain 
 * Click "Save rules"
 * Remove the existing HTTP:8080 listener from the load balancer
 
+<a name="figure_11">
+
 > _Figure 11:_
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_add_listener.png" width="600">
+
+<a name="figure_12">
 
 > _Figure 12:_
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_listener.png" width="600">
 
+<a name="figure_13">
+
 > _Figure 13:_
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_warning.png" width="800">
 
+<a name="figure_14">
+
 > _Figure 14:_
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_security_groups.png" width="600">
+
+<a name="figure_15">
 
 > _Figure 15:_
 >
@@ -163,6 +189,8 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 * Select the checkbox next to the "mlab-data-api" task (Fig. 16)
 * Click "Create new revision"
 
+<a name="figure_16">
+
 > _Figure 16:_
 >
 > <img title="Task Definitions" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_01_task_definitions.png" width="600">
@@ -175,9 +203,13 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 * Click the blue "Update" button
 * Click the blue "Create" button
 
+<a name="figure_17">
+
 > _Figure 17:_
 >
 > <img title="Container Definitions" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_02_container_definitions.png" width="600">
+
+<a name="figure_18">
 
 > _Figure 18:_
 >
@@ -192,17 +224,25 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 * Click "Skip to review"
 * Click "Update service"
 
+<a name="figure_19">
+
 > _Figure 19:_
 >
 > <img title="Clusters" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_clusters.png" width="600">
+
+<a name="figure_20">
 
 > _Figure 20:_
 >
 > <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_cluster.png" width="600">
 
+<a name="figure_21">
+
 > _Figure 21:_
 >
 > <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_service.png" width="800">
+
+<a name="figure_22">
 
 > _Figure 22:_
 >
