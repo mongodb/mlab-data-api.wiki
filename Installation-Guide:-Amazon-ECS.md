@@ -114,6 +114,26 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_load_balancer.png" width="600">
 
+### 8. Enable SSL
+
+The default load balancer that the above process creates for you is using plain HTTP on port 8080.  If you want to enable SSL (HTTPS) for a more secure connection, follow these instructions:
+
+* Navigate to your load balancer as described in the previous step
+* On the "Listeners" tab, click the "Add listener" button
+* Fill out the form:
+  * Set the **Protocol** to HTTPS and the **port** to 443
+  * Click "Add action"
+  * Choose "Forward to..." and choose the group for the mlab-data-api service
+  * Choose your security policy
+  * Choose your SSL certificate, optionally creating a new one if needed
+  * Click the "Update" button
+* Click the yellow triangle next to the newly created listener
+* Click the link to the security group in the tooltip that appears
+* Click on the security group
+* Edit the inbound rules and change the type to HTTPS and allow traffic from "Anywhere" (or something more restrictive if desired)
+* Click "Save rules"
+* Remove the existing HTTP:8080 listener from the load balancer
+
 ## Modifying Running Configuration
 
 Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration (`MLAB_DATA_API_CONFIG`) of your running mLab Data API ECS deployment
