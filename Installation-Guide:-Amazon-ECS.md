@@ -137,12 +137,14 @@ The default load balancer that the above process creates for you is using plain 
 * Navigate to your load balancer as described in the previous step
 * On the "Listeners" tab, click the "Add listener" button ([Fig. 11](#figure_11))
 * Fill out the form: ([Fig. 12](#figure_12))
-  * Set the **Protocol** to HTTPS and the **port** to 443
-  * Click "Add action"
-  * Choose "Forward to..." and choose the group for the mlab-data-api service
+  * In the **Protocol : port** section, set the Protocol to "HTTPS" and the port to "443"
+  * In the "Default action(s)" section, click "Add action" 
+    * Choose "Forward to..."
+    * In the “Target group:” field, select the target group for the mlab-data-api service
+    * Click on the blue check icon to save.
   * Choose your security policy
   * Choose your SSL certificate, optionally creating a new one if needed
-  * Click the "Update" button
+  * Click the "Save" button
 * Click the yellow triangle next to the newly created listener ([Fig. 13](#figure_13))
 * Click the link to the security group in the tooltip that appears
 * Click on the security group ([Fig. 14](#figure_14))
