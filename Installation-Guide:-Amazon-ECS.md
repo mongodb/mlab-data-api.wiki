@@ -34,12 +34,12 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 ### 2. Configure custom container
 
-* Click the "Configure" button in the "custom" container definition (Fig. 2)
-* Fill out the following container fields (Fig. 3):
+* Click the "Configure" button in the "custom" container definition ([Fig. 2](#figure_2))
+* Fill out the following container fields ([Fig. 3](#figure_3)):
   * **Container name**: mlab-data-api
   * **Image**: quay.io/mongodb/mlab-data-api
   * **Port mappings**: 8080 | tcp
-* Expand the “Advanced” settings and fill out the environment variables (Fig. 4):
+* Expand the “Advanced” settings and fill out the environment variables ([Fig. 4](#figure_4)):
   * **`MLAB_DATA_API_KEY`**: Secret API key for authenticating all requests
   * **`MLAB_DATA_API_CONFIG`**: Raw JSON config (see [Configuration](https://github.com/mongodb/mlab-data-api/wiki/Configuration) for more info)
     * Configure the port as 8080
@@ -67,7 +67,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 ### 3. Configure task
 
 * Click the "Edit" button in the "Task Definition" section
-* Set the "Task definition name" to "mlab-data-api" (Fig. 5)
+* Set the "Task definition name" to "mlab-data-api" ([Fig. 5](#figure_5))
 * Click the blue "Save" button
 * Click the blue "Next" button
 
@@ -79,7 +79,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 ### 4. Configure service
 
-* For "Load balancer type" choose "Application Load Balancer" (Fig. 6)
+* For "Load balancer type" choose "Application Load Balancer" ([Fig. 6](#figure_6))
 * Click the blue "Next" button
 
 <a name="figure_6">
@@ -90,7 +90,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 ### 5. Configure cluster
 
-* Set "Cluster name" to "mlab-data-api" (Fig. 7)
+* Set "Cluster name" to "mlab-data-api" ([Fig. 7](#figure_7))
 * Click the blue "Next" button 
 
 <a name="figure_7">
@@ -107,9 +107,9 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 ### 7. Find your service's DNS name
 
-* To make requests to the API, you’ll need the DNS address for the gateway.  To find it, first click on the “Target Group Name” under “Load Balancing” in the “Details” tab of the service, which will take you to the group. (Fig. 8)
-* Click on the "Load balancer" ID in the "Basic Configuration" section to go to the load balancer configuration. (Fig. 9)
-* Copy the "DNS name" from the "Basic Configuration" section and use that as the base URL for your API requests. (Fig. 10)
+* To make requests to the API, you’ll need the DNS address for the gateway.  To find it, first click on the “Target Group Name” under “Load Balancing” in the “Details” tab of the service, which will take you to the group. ([Fig. 8](#figure_8))
+* Click on the "Load balancer" ID in the "Basic Configuration" section to go to the load balancer configuration. ([Fig. 9](#figure_9))
+* Copy the "DNS name" from the "Basic Configuration" section and use that as the base URL for your API requests. ([Fig. 10](#figure_10))
   * Consider creating a more useful DNS entry that maps to the above DNS name for convenience.
 
 <a name="figure_8">
@@ -135,18 +135,18 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 The default load balancer that the above process creates for you is using plain HTTP on port 8080.  If you want to enable SSL (HTTPS) for a more secure connection, follow these instructions:
 
 * Navigate to your load balancer as described in the previous step
-* On the "Listeners" tab, click the "Add listener" button (Fig. 11)
-* Fill out the form: (Fig. 12)
+* On the "Listeners" tab, click the "Add listener" button ([Fig. 11](#figure_11))
+* Fill out the form: ([Fig. 12](#figure_12))
   * Set the **Protocol** to HTTPS and the **port** to 443
   * Click "Add action"
   * Choose "Forward to..." and choose the group for the mlab-data-api service
   * Choose your security policy
   * Choose your SSL certificate, optionally creating a new one if needed
   * Click the "Update" button
-* Click the yellow triangle next to the newly created listener (Fig. 13)
+* Click the yellow triangle next to the newly created listener ([Fig. 13](#figure_13))
 * Click the link to the security group in the tooltip that appears
-* Click on the security group (Fig. 14)
-* Edit the inbound rules and change the type to HTTPS and allow traffic from "Anywhere" (or something more restrictive if desired) (Fig. 15)
+* Click on the security group ([Fig. 14](#figure_14))
+* Edit the inbound rules and change the type to HTTPS and allow traffic from "Anywhere" (or something more restrictive if desired) ([Fig. 15](#figure_15))
 * Click "Save rules"
 * Remove the existing HTTP:8080 listener from the load balancer
 
@@ -186,7 +186,7 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 
 ### 1. Create new task revision
 * Click on "Task Definitions" in the left nav
-* Select the checkbox next to the "mlab-data-api" task (Fig. 16)
+* Select the checkbox next to the "mlab-data-api" task ([Fig. 16](#figure_16))
 * Click "Create new revision"
 
 <a name="figure_16">
@@ -197,9 +197,9 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 
 ### 2. Modify container configuration
 * Scroll down to "Container Definitions" section
-* Click on the "mlab-data-api" container (Fig. 17)
+* Click on the "mlab-data-api" container ([Fig. 17](#figure_17))
 * Scroll down to the "Environment variables" section
-* Modify the `MLAB_DATA_API_KEY` and `MLAB_DATA_API_CONFIG` variables as needed (Fig. 18)
+* Modify the `MLAB_DATA_API_KEY` and `MLAB_DATA_API_CONFIG` variables as needed ([Fig. 18](#figure_18))
 * Click the blue "Update" button
 * Click the blue "Create" button
 
@@ -217,10 +217,10 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 
 ### 3. Deploy new task revision
 * Click on "Clusters" in the left nav
-* Click on the "mlab-data-api" cluster (Fig. 19)
-* In the "Services" tab, click on the "mlab-data-api-service" (Fig. 20)
-* Click the blue "Update" button (Fig. 21)
-* In the "Task Definition" section, select the latest revision (Fig. 22)
+* Click on the "mlab-data-api" cluster ([Fig. 19](#figure_19))
+* In the "Services" tab, click on the "mlab-data-api-service" ([Fig. 20](#figure_20))
+* Click the blue "Update" button ([Fig. 21](#figure_21))
+* In the "Task Definition" section, select the latest revision ([Fig. 22](#figure_22))
 * Click "Skip to review"
 * Click "Update service"
 
