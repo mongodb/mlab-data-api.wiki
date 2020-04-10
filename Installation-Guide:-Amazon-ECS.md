@@ -116,7 +116,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 ## Modifying Running Configuration
 
-Follow these steps to change the API key or configuration of your running mLab Data API ECS deployment
+Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration (`MLAB_DATA_API_CONFIG`) of your running mLab Data API ECS deployment
 
 ### 1. Create new task revision
 * Click on "Task Definitions" in the left nav
