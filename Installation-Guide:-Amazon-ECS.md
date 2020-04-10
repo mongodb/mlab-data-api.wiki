@@ -119,20 +119,40 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 The default load balancer that the above process creates for you is using plain HTTP on port 8080.  If you want to enable SSL (HTTPS) for a more secure connection, follow these instructions:
 
 * Navigate to your load balancer as described in the previous step
-* On the "Listeners" tab, click the "Add listener" button
-* Fill out the form:
+* On the "Listeners" tab, click the "Add listener" button (Fig. 11)
+* Fill out the form: (Fig. 12)
   * Set the **Protocol** to HTTPS and the **port** to 443
   * Click "Add action"
   * Choose "Forward to..." and choose the group for the mlab-data-api service
   * Choose your security policy
   * Choose your SSL certificate, optionally creating a new one if needed
   * Click the "Update" button
-* Click the yellow triangle next to the newly created listener
+* Click the yellow triangle next to the newly created listener (Fig. 13)
 * Click the link to the security group in the tooltip that appears
-* Click on the security group
-* Edit the inbound rules and change the type to HTTPS and allow traffic from "Anywhere" (or something more restrictive if desired)
+* Click on the security group (Fig. 14)
+* Edit the inbound rules and change the type to HTTPS and allow traffic from "Anywhere" (or something more restrictive if desired) (Fig. 15)
 * Click "Save rules"
 * Remove the existing HTTP:8080 listener from the load balancer
+
+> _Figure 11:_
+>
+> <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_add_listener.png" width="600">
+
+> _Figure 12:_
+>
+> <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_listener.png" width="600">
+
+> _Figure 13:_
+>
+> <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_warning.png" width="800">
+
+> _Figure 14:_
+>
+> <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_security_groups.png" width="600">
+
+> _Figure 15:_
+>
+> <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_rule.png" width="600">
 
 ## Modifying Running Configuration
 
@@ -140,51 +160,51 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 
 ### 1. Create new task revision
 * Click on "Task Definitions" in the left nav
-* Select the checkbox next to the "mlab-data-api" task (Fig. 11)
+* Select the checkbox next to the "mlab-data-api" task (Fig. 16)
 * Click "Create new revision"
 
-> _Figure 11:_
+> _Figure 16:_
 >
 > <img title="Task Definitions" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_01_task_definitions.png" width="600">
 
 ### 2. Modify container configuration
 * Scroll down to "Container Definitions" section
-* Click on the "mlab-data-api" container (Fig. 12)
+* Click on the "mlab-data-api" container (Fig. 17)
 * Scroll down to the "Environment variables" section
-* Modify the `MLAB_DATA_API_KEY` and `MLAB_DATA_API_CONFIG` variables as needed (Fig. 13)
+* Modify the `MLAB_DATA_API_KEY` and `MLAB_DATA_API_CONFIG` variables as needed (Fig. 18)
 * Click the blue "Update" button
 * Click the blue "Create" button
 
-> _Figure 12:_
+> _Figure 17:_
 >
 > <img title="Container Definitions" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_02_container_definitions.png" width="600">
 
-> _Figure 13:_
+> _Figure 18:_
 >
 > <img title="Environment Variables" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_02_environment_variables.png" width="800">
 
 ### 3. Deploy new task revision
 * Click on "Clusters" in the left nav
-* Click on the "mlab-data-api" cluster (Fig. 14)
-* In the "Services" tab, click on the "mlab-data-api-service" (Fig. 15)
-* Click the blue "Update" button (Fig. 16)
-* In the "Task Definition" section, select the latest revision (Fig. 17)
+* Click on the "mlab-data-api" cluster (Fig. 19)
+* In the "Services" tab, click on the "mlab-data-api-service" (Fig. 20)
+* Click the blue "Update" button (Fig. 21)
+* In the "Task Definition" section, select the latest revision (Fig. 22)
 * Click "Skip to review"
 * Click "Update service"
 
-> _Figure 14:_
+> _Figure 19:_
 >
 > <img title="Clusters" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_clusters.png" width="600">
 
-> _Figure 15:_
+> _Figure 20:_
 >
 > <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_cluster.png" width="600">
 
-> _Figure 16:_
+> _Figure 21:_
 >
 > <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_service.png" width="800">
 
-> _Figure 17:_
+> _Figure 22:_
 >
 > <img title="Revision" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_revision.png" width="600">
 
