@@ -1,6 +1,6 @@
 ## Contents
 
-This page contains instructions for deploying the mLab Data API to Amazon ECS and maintaining the configuration of the deployment after it is running.
+This page contains instructions for deploying the mLab Data API to [Amazon Elastic Container Service (ECS)](https://aws.amazon.com/ecs/) and maintaining the configuration of the deployment after it is running.
 
 * [Prerequisites](#prerequisites)
 * [Deploying to Amazon ECS](#deploying-to-amazon-ecs)
