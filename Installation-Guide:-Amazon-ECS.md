@@ -4,6 +4,14 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 * [Prerequisites](#prerequisites)
 * [Deploying to Amazon ECS](#deploying-to-amazon-ecs)
+  * [1. Login to ECS and click "Get Started"](#1-login-to-ecs-and-click-get-started)
+  * [2. Configure custom container](#2-configure-custom-container)
+  * [3. Configure task](#3-configure-task)
+  * [4. Configure service](#4-configure-service)
+  * [5. Configure cluster](#5-configure-cluster)
+  * [6. Build](#6-build)
+  * [7. Find your service's DNS name](#7-find-your-services-dns-name)
+  * [8. Enable SSL](#8-enable-ssl)
 * [Modifying Running Configuration](#modifying-running-configuration)
 
 ## Prerequisites
