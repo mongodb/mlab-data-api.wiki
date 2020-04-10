@@ -8,7 +8,13 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 ## Prerequisites
 
-* [Setting up with Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/get-set-up-for-amazon-ecs.html)
+### 1. Sign up for AWS
+
+* If you do not already have an AWS account, you can sign up for one here: https://portal.aws.amazon.com/billing/signup
+
+### 2. Create an IAM user
+
+* You will need an AWS Identity and Access Management (IAM) user with the `AdministratorAccess` policy.  If you do not already have such a user, you can follow the instructions to create one here:  https://docs.aws.amazon.com/AmazonECS/latest/developerguide/get-set-up-for-amazon-ecs.html#create-an-iam-user
 
 ## Deploying to Amazon ECS
 
