@@ -27,7 +27,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 <a name="figure_1">
 
-> _Figure 1:_
+> _Figure 1:_  ([go back ⬆️](#1-login-to-ecs-and-click-get-started))
 >
 > <img title="Get Started" src="https://github.com/mongodb/mlab-data-api/wiki/images/01_get_started.png" width="600">
 
@@ -47,19 +47,19 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 <a name="figure_2">
 
-> _Figure 2:_
+> _Figure 2:_  ([go back ⬆️](#2-configure-custom-cluster))
 >
 > <img title="Container" src="https://github.com/mongodb/mlab-data-api/wiki/images/02_container.png" width="600">
 
 <a name="figure_3">
 
-> _Figure 3:_
+> _Figure 3:_  ([go back ⬆️](#2-configure-custom-cluster))
 >
 > <img title="Custom container" src="https://github.com/mongodb/mlab-data-api/wiki/images/02_custom_container.png" width="600">
 
 <a name="figure_4">
 
-> _Figure 4:_
+> _Figure 4:_  ([go back ⬆️](#2-configure-custom-cluster))
 >
 > <img title="Environment vars" src="https://github.com/mongodb/mlab-data-api/wiki/images/02_env_vars.png" width="700">
 
@@ -73,7 +73,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 <a name="figure_5">
 
-> _Figure 5:_
+> _Figure 5:_  ([go back ⬆️](#3-configure-task))
 >
 > <img title="Task" src="https://github.com/mongodb/mlab-data-api/wiki/images/03_task.png" width="600">
 
@@ -84,7 +84,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 <a name="figure_6">
 
-> _Figure 6:_
+> _Figure 6:_  ([go back ⬆️](#4-configure-service))
 >
 > <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/04_service.png" width="600">
 
@@ -95,7 +95,7 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 <a name="figure_7">
 
-> _Figure 7:_
+> _Figure 7:_  ([go back ⬆️](#5-configure-cluster))
 >
 > <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/05_cluster.png" width="600">
 
@@ -114,19 +114,19 @@ This page contains instructions for deploying the mLab Data API to [Amazon Elast
 
 <a name="figure_8">
 
-> _Figure 8:_
+> _Figure 8:_  ([go back ⬆️](#7-find-your-services-dns-name))
 >
 > <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_service.png" width="600">
 
 <a name="figure_9">
 
-> _Figure 9:_
+> _Figure 9:_  ([go back ⬆️](#7-find-your-services-dns-name))
 >
 > <img title="Group" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_group.png" width="600">
 
 <a name="figure_10">
 
-> _Figure 10:_
+> _Figure 10:_  ([go back ⬆️](#7-find-your-services-dns-name))
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/07_load_balancer.png" width="600">
 
@@ -152,31 +152,31 @@ The default load balancer that the above process creates for you is using plain 
 
 <a name="figure_11">
 
-> _Figure 11:_
+> _Figure 11:_  ([go back ⬆️](#8-enable-ssl))
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_add_listener.png" width="600">
 
 <a name="figure_12">
 
-> _Figure 12:_
+> _Figure 12:_  ([go back ⬆️](#8-enable-ssl))
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_listener.png" width="600">
 
 <a name="figure_13">
 
-> _Figure 13:_
+> _Figure 13:_  ([go back ⬆️](#8-enable-ssl))
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_warning.png" width="800">
 
 <a name="figure_14">
 
-> _Figure 14:_
+> _Figure 14:_  ([go back ⬆️](#8-enable-ssl))
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_security_groups.png" width="600">
 
 <a name="figure_15">
 
-> _Figure 15:_
+> _Figure 15:_  ([go back ⬆️](#8-enable-ssl))
 >
 > <img title="Load Balancer" src="https://github.com/mongodb/mlab-data-api/wiki/images/08_rule.png" width="600">
 
@@ -191,7 +191,7 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 
 <a name="figure_16">
 
-> _Figure 16:_
+> _Figure 16:_  ([go back ⬆️](#1-create-new-task-revision))
 >
 > <img title="Task Definitions" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_01_task_definitions.png" width="600">
 
@@ -205,13 +205,13 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 
 <a name="figure_17">
 
-> _Figure 17:_
+> _Figure 17:_  ([go back ⬆️](#2-modify-container-configuration))
 >
 > <img title="Container Definitions" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_02_container_definitions.png" width="600">
 
 <a name="figure_18">
 
-> _Figure 18:_
+> _Figure 18:_  ([go back ⬆️](#2-modify-container-configuration))
 >
 > <img title="Environment Variables" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_02_environment_variables.png" width="800">
 
@@ -226,25 +226,25 @@ Follow these steps to change the API key (`MLAB_DATA_API_KEY`) or configuration 
 
 <a name="figure_19">
 
-> _Figure 19:_
+> _Figure 19:_  ([go back ⬆️](#3-deploy-new-task-revision))
 >
 > <img title="Clusters" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_clusters.png" width="600">
 
 <a name="figure_20">
 
-> _Figure 20:_
+> _Figure 20:_  ([go back ⬆️](#3-deploy-new-task-revision))
 >
 > <img title="Cluster" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_cluster.png" width="600">
 
 <a name="figure_21">
 
-> _Figure 21:_
+> _Figure 21:_  ([go back ⬆️](#3-deploy-new-task-revision))
 >
 > <img title="Service" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_service.png" width="800">
 
 <a name="figure_22">
 
-> _Figure 22:_
+> _Figure 22:_  ([go back ⬆️](#3-deploy-new-task-revision))
 >
 > <img title="Revision" src="https://github.com/mongodb/mlab-data-api/wiki/images/m_03_revision.png" width="600">
 
