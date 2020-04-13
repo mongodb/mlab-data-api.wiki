@@ -151,6 +151,7 @@ The default load balancer that the above process creates for you is using plain 
     * In the “Target group:” field, select the target group for the mlab-data-api service
     * Click on the blue check icon to save.
   * Choose your security policy
+    * If you are unsure which policy to use, [Amazon recommends using ELBSecurityPolicy-2016-08](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-security-policy-table.html)
   * Choose your SSL certificate, optionally creating a new one if needed
   * Click the "Save" button
 * Click the yellow triangle next to the newly created listener ([Fig. 13](#figure_13))
