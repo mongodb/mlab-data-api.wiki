@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* [docker CLI](https://www.docker.com/)
+* [Docker CLI](https://www.docker.com/)
 * [Heroku account](https://signup.heroku.com/)
 * [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
 
