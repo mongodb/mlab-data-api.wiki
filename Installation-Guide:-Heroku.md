@@ -27,4 +27,10 @@ heroku container:release --app <APP> web
 * Do **NOT** configure a `port` in your configuration.  Heroku will set this up for you
 * See [Configuration](https://github.com/mongodb/mlab-data-api/wiki/Configuration) for more details
 
+## Usage
 
+Once deployed, your mLab Data API deployment can be reached at:
+
+```
+https://<APP>.herokuapp.com/api/1
+```
