@@ -12,7 +12,8 @@ heroku create <APP>
 heroku config:set --app <APP> MLAB_DATA_API_KEY=<API_KEY>
 heroku config:set --app <APP> MLAB_DATA_API_CONFIG=<CONFIG>
 heroku container:login
-docker tag quay.io/mongodb/mlab-data-api registry.heroku.com/<APP>/web
+docker pull quay.io/mongodb/mlab-data-api:latest
+docker tag quay.io/mongodb/mlab-data-api:latest registry.heroku.com/<APP>/web
 docker push registry.heroku.com/<APP>/web
 heroku container:release --app <APP> web
 ```
